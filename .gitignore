@@ -29,32 +29,42 @@
 *.app
 
 ### JetBrains template
-# Covers JetBrains IDEs: IntelliJ, RubyMine, PhpStorm, AppCode, PyCharm, CLion, Android Studio and Webstorm
-# Reference: https://intellij-support.jetbrains.com/hc/en-us/articles/206544839
-
 # User-specific stuff:
-.idea/workspace.xml
-.idea/tasks.xml
-.idea/dictionaries
-.idea/vcs.xml
-.idea/jsLibraryMappings.xml
-
-# Sensitive or high-churn files:
-.idea/dataSources.ids
-.idea/dataSources.xml
-.idea/dataSources.local.xml
-.idea/sqlDataSources.xml
-.idea/dynamic.xml
-.idea/uiDesigner.xml
-
-# Gradle:
-.idea/gradle.xml
-.idea/libraries
-
-# Mongo Explorer plugin:
-.idea/mongoSettings.xml
+.idea/
 
 ## File-based project format:
 *.iws
 
+# CMake
+CMakeLists.txt.user
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+*.make
+CTestTestfile.cmake
+_deps/
+
+# Build directories
+build/
 cmake-build-*/
+out/
+
+# CMake Files
+CMakeFiles/
+CMakeScripts/
+
+# Dependency files
+*.d
+
+# Compiled files
+*.obj
+*.obj.d
+
+# Astraemulator specific
+Astraemulator/build/
+
+# u8g2 build artifacts (if any)
+u8g2/**/build/
+
+
